@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the information below."
+title: "SEANO Collision Avoidance"
+type: software
+
+authors:
+  - given-names: "Muhammad Naufal Haidar"
+    family-names: "Rizq"
+    email: "seanousv@gmail.com"
+
+repository-code: "https://github.com/seanousv/seano-collision-avoidance"
+url: "https://github.com/seanousv/seano-collision-avoidance"
+license: "MIT"
+version: "0.1.0"
+
+keywords:
+  - "USV"
+  - "collision avoidance"
+  - "ROS 2"
+  - "ArduPilot"
+  - "MAVROS"
+  - "computer vision"
+  - "robotics"
+  - "differential thrust"
+
+abstract: >
+  Camera-based collision avoidance module for SEANO USV built on ROS 2 Humble,
+  validated using ArduPilot SITL (ArduRover rover-skid) and designed for Jetson deployment.
+  The control interface prioritizes left/right (differential thrust) commands with a safety-limited actuation pipeline.
+
+preferred-citation:
+  type: software
+  title: "SEANO Collision Avoidance"
+  authors:
+    - given-names: "Muhammad Naufal Haidar"
+      family-names: "Rizq"
+  version: "0.1.0"
+  url: "https://github.com/seanousv/seano-collision-avoidance"

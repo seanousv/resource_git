@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="usv_world">
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <!-- AIR -->
+    <model name="water_surface">
+      <static>true</static>
+      <pose>0 0 0.1 0 0 0</pose>
+
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+
+          <material>
+            <ambient>0 0 1 0.4</ambient>
+            <diffuse>0 0 1 0.4</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <include>
+      <uri>model://usv_box</uri>
+      <pose>0 0 0.15 0 0 0</pose>
+    </include>
+
+  </world>
+</sdf>

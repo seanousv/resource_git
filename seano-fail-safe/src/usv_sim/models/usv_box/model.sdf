@@ -1,0 +1,51 @@
+<sdf version="1.6">
+  <model name="usv_box">
+    <static>false</static>
+
+    <link name="base_link">
+
+      <visual name="visual">
+        <pose>2 -1 0 1.5708 0 3.1416</pose>
+        <geometry>
+          <mesh>
+            <uri>model://usv_box/meshes/usv_visual.dae</uri>
+            <scale>0.001 0.001 0.001</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      
+      <inertial>
+  <mass>10.0</mass>
+  <inertia>
+    <ixx>1.0</ixx>
+    <iyy>1.0</iyy>
+    <izz>1.0</izz>
+    <ixy>0.0</ixy>
+    <ixz>0.0</ixz>
+    <iyz>0.0</iyz>
+  </inertia>
+</inertial>
+
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>1.5 0.8 0.3</size>
+          </box>
+        </geometry>
+      </collision>
+
+    </link>
+    
+    <plugin name="planar_move" filename="libgazebo_ros_planar_move.so">
+      <ros>
+        <namespace>/usv</namespace>
+      </ros>
+
+      <command_topic>cmd_vel</command_topic>
+      <odometry_topic>odom</odometry_topic>
+      <odometry_frame>odom</odometry_frame>
+      <robot_base_frame>base_link</robot_base_frame>
+    </plugin>
+
+  </model>
+</sdf>
