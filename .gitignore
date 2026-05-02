@@ -1,0 +1,17 @@
+# ROS / colcon generated folders
+build/
+install/
+log/
+
+# MAVLink telemetry logs
+*.tlog
+*.tlog.raw
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+.vscode/
