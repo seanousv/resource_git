@@ -1,0 +1,26 @@
+[4.875s] Invoking command in '/home/seano/resource_git/build/seano_anti_theft': PYTHONPATH=/home/seano/resource_git/build/seano_anti_theft/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_anti_theft/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_anti_theft/build --no-deps symlink_data
+[5.460s] /home/seano/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[5.460s]   warnings.warn(msg)
+[5.942s] running develop
+[6.442s] running egg_info
+[6.480s] creating seano_anti_theft.egg-info
+[6.480s] writing seano_anti_theft.egg-info/PKG-INFO
+[6.481s] writing dependency_links to seano_anti_theft.egg-info/dependency_links.txt
+[6.482s] writing entry points to seano_anti_theft.egg-info/entry_points.txt
+[6.482s] writing requirements to seano_anti_theft.egg-info/requires.txt
+[6.482s] writing top-level names to seano_anti_theft.egg-info/top_level.txt
+[6.483s] writing manifest file 'seano_anti_theft.egg-info/SOURCES.txt'
+[6.583s] reading manifest file 'seano_anti_theft.egg-info/SOURCES.txt'
+[6.586s] writing manifest file 'seano_anti_theft.egg-info/SOURCES.txt'
+[6.640s] running build_ext
+[6.641s] Creating /home/seano/resource_git/install/seano_anti_theft/lib/python3.10/site-packages/seano-anti-theft.egg-link (link to .)
+[6.644s] Installing theft_node script to /home/seano/resource_git/install/seano_anti_theft/lib/seano_anti_theft
+[6.645s] 
+[6.645s] Installed /home/seano/resource_git/build/seano_anti_theft
+[6.646s] running symlink_data
+[6.647s] creating /home/seano/resource_git/install/seano_anti_theft/share/ament_index/resource_index/packages
+[6.648s] symbolically linking /home/seano/resource_git/build/seano_anti_theft/resource/seano_anti_theft -> /home/seano/resource_git/install/seano_anti_theft/share/ament_index/resource_index/packages
+[6.649s] symbolically linking /home/seano/resource_git/build/seano_anti_theft/package.xml -> /home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft
+[6.650s] creating /home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/launch
+[6.650s] symbolically linking /home/seano/resource_git/build/seano_anti_theft/launch/anti_theft.launch.py -> /home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/launch
+[6.844s] Invoked command in '/home/seano/resource_git/build/seano_anti_theft' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_anti_theft/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_anti_theft/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_anti_theft/build --no-deps symlink_data

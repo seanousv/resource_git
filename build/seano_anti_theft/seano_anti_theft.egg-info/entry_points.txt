@@ -1,0 +1,2 @@
+[console_scripts]
+theft_node = seano_anti_theft.theft_node:main

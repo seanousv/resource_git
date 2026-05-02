@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating seano_waypoint_control.egg-info
+writing seano_waypoint_control.egg-info/PKG-INFO
+writing dependency_links to seano_waypoint_control.egg-info/dependency_links.txt
+writing entry points to seano_waypoint_control.egg-info/entry_points.txt
+writing requirements to seano_waypoint_control.egg-info/requires.txt
+writing top-level names to seano_waypoint_control.egg-info/top_level.txt
+writing manifest file 'seano_waypoint_control.egg-info/SOURCES.txt'
+reading manifest file 'seano_waypoint_control.egg-info/SOURCES.txt'
+writing manifest file 'seano_waypoint_control.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/seano/resource_git/install/seano_waypoint_control/lib/python3.10/site-packages/seano-waypoint-control.egg-link (link to .)
+Installing seano_waypoint_control script to /home/seano/resource_git/install/seano_waypoint_control/lib/seano_waypoint_control
+
+Installed /home/seano/resource_git/build/seano_waypoint_control
+running symlink_data
+creating /home/seano/resource_git/install/seano_waypoint_control/share/ament_index/resource_index/packages
+symbolically linking /home/seano/resource_git/build/seano_waypoint_control/resource/seano_waypoint_control -> /home/seano/resource_git/install/seano_waypoint_control/share/ament_index/resource_index/packages
+symbolically linking /home/seano/resource_git/build/seano_waypoint_control/package.xml -> /home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control

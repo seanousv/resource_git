@@ -1,0 +1,63 @@
+[5.253s] Invoking command in '/home/seano/resource_git/build/seano_vision': PYTHONPATH=/home/seano/resource_git/build/seano_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_vision/build --no-deps symlink_data
+[6.792s] running develop
+[6.925s] running egg_info
+[6.979s] creating seano_vision.egg-info
+[6.980s] writing seano_vision.egg-info/PKG-INFO
+[6.981s] writing dependency_links to seano_vision.egg-info/dependency_links.txt
+[6.986s] writing entry points to seano_vision.egg-info/entry_points.txt
+[6.987s] writing requirements to seano_vision.egg-info/requires.txt
+[6.987s] writing top-level names to seano_vision.egg-info/top_level.txt
+[6.988s] writing manifest file 'seano_vision.egg-info/SOURCES.txt'
+[7.085s] reading manifest file 'seano_vision.egg-info/SOURCES.txt'
+[7.089s] writing manifest file 'seano_vision.egg-info/SOURCES.txt'
+[7.132s] running build_ext
+[7.132s] Creating /home/seano/resource_git/install/seano_vision/lib/python3.10/site-packages/seano-vision.egg-link (link to .)
+[7.133s] Adding seano-vision 0.1.0 to easy-install.pth file
+[7.135s] Installing actuator_safety_limiter_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.136s] Installing auto_controller_stub_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.136s] Installing camera_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.137s] Installing command_mux_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.137s] Installing detector_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.137s] Installing false_positive_guard_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.137s] Installing frame_freeze_detector_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.138s] Installing mavros_rc_override_bridge_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.139s] Installing mission_mode_manager_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.139s] Installing multi_target_fusion_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.139s] Installing risk_evaluator_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.139s] Installing teleop_diff_thruster_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.139s] Installing test_maneuver_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.139s] Installing thrsteer_to_auto_left_right_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.140s] Installing time_sync_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.140s] Installing vision_quality_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.140s] Installing watchdog_failsafe_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.140s] Installing waterline_horizon_node script to /home/seano/resource_git/install/seano_vision/lib/seano_vision
+[7.141s] 
+[7.141s] Installed /home/seano/resource_git/build/seano_vision
+[7.147s] running symlink_data
+[7.147s] creating /home/seano/resource_git/install/seano_vision/share/ament_index/resource_index/packages
+[7.147s] symbolically linking /home/seano/resource_git/build/seano_vision/resource/seano_vision -> /home/seano/resource_git/install/seano_vision/share/ament_index/resource_index/packages
+[7.147s] symbolically linking /home/seano/resource_git/build/seano_vision/package.xml -> /home/seano/resource_git/install/seano_vision/share/seano_vision
+[7.148s] creating /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.148s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase2_camera_detector_test.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.148s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase2_camera_usb_test.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.148s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/demo_full_ca.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.148s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase4_takeover_actuation_test.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.149s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/run_auto_stack.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.149s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase1_maneuver_record.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.149s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase3_watchdog_camera_only.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.149s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase2_camera_source_test.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.149s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase5_mission_avoid_integration.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.149s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/demo_mavros_actuation_test.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.150s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase1_maneuver_test.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.150s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/demo_risk.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.150s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/lake_auto_demo_hw.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.150s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase2_camera_detector_watchdog_test.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.150s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/phase7_cuav_usb_hardware.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.150s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/demo_detect.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.150s] symbolically linking /home/seano/resource_git/build/seano_vision/launch/lake_auto_demo.launch.py -> /home/seano/resource_git/install/seano_vision/share/seano_vision/launch
+[7.150s] creating /home/seano/resource_git/install/seano_vision/share/seano_vision/config
+[7.150s] symbolically linking /home/seano/resource_git/build/seano_vision/config/camera_hp_rtsp.yaml -> /home/seano/resource_git/install/seano_vision/share/seano_vision/config
+[7.151s] symbolically linking /home/seano/resource_git/build/seano_vision/config/camera_usb.yaml -> /home/seano/resource_git/install/seano_vision/share/seano_vision/config
+[7.151s] creating /home/seano/resource_git/install/seano_vision/share/seano_vision/models
+[7.151s] symbolically linking /home/seano/resource_git/build/seano_vision/models/yolov8n.pt -> /home/seano/resource_git/install/seano_vision/share/seano_vision/models
+[7.603s] Invoked command in '/home/seano/resource_git/build/seano_vision' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_vision/build --no-deps symlink_data

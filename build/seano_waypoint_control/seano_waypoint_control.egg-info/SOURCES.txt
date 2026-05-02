@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+resource/seano_waypoint_control
+seano_waypoint_control/__init__.py
+seano_waypoint_control/seano_waypoint_control.py
+seano_waypoint_control.egg-info/PKG-INFO
+seano_waypoint_control.egg-info/SOURCES.txt
+seano_waypoint_control.egg-info/dependency_links.txt
+seano_waypoint_control.egg-info/entry_points.txt
+seano_waypoint_control.egg-info/requires.txt
+seano_waypoint_control.egg-info/top_level.txt
+seano_waypoint_control.egg-info/zip-safe

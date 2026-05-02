@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: seano_vision
+Version: 0.1.0
+Summary: SEANO collision avoidance nodes (ROS2 Humble + MAVROS2 + ArduRover SITL).
+Maintainer: seano
+Maintainer-email: seano@todo.todo
+License: MIT
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

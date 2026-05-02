@@ -1,0 +1,629 @@
+[0.248s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.248s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff83e70a90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff8403a5f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff8403a5f0>>)
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.344s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/seano/resource_git'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.378s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.378s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.378s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.378s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extensions ['ignore', 'ignore_ament_install']
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extension 'ignore'
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extension 'ignore_ament_install'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extensions ['colcon_pkg']
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extension 'colcon_pkg'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extensions ['colcon_meta']
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extension 'colcon_meta'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extensions ['ros']
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(seano-anti-theft) by extension 'ros'
+[0.393s] DEBUG:colcon.colcon_core.package_identification:Package 'seano-anti-theft' with type 'ros.ament_python' and name 'seano_anti_theft'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extensions ['ignore', 'ignore_ament_install']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extension 'ignore'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extension 'ignore_ament_install'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extensions ['colcon_pkg']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extension 'colcon_pkg'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extensions ['colcon_meta']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extension 'colcon_meta'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extensions ['ros']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(seano-autonomous-control) by extension 'ros'
+[0.397s] DEBUG:colcon.colcon_core.package_identification:Package 'seano-autonomous-control' with type 'ros.ament_python' and name 'seano_waypoint_control'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extensions ['ignore', 'ignore_ament_install']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extension 'ignore'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extension 'ignore_ament_install'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extensions ['colcon_pkg']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extension 'colcon_pkg'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extensions ['colcon_meta']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extension 'colcon_meta'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extensions ['ros']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extension 'ros'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extensions ['cmake', 'python']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extension 'cmake'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extension 'python'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extensions ['python_setup_py']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance) by extension 'python_setup_py'
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/build) by extensions ['ignore', 'ignore_ament_install']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/build) by extension 'ignore'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/build) ignored
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extension 'ignore'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extension 'ignore_ament_install'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extensions ['colcon_pkg']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extension 'colcon_pkg'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extensions ['colcon_meta']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extension 'colcon_meta'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extensions ['ros']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extension 'ros'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extensions ['cmake', 'python']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extension 'cmake'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extension 'python'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extensions ['python_setup_py']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/docs) by extension 'python_setup_py'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/install) by extensions ['ignore', 'ignore_ament_install']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/install) by extension 'ignore'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/install) ignored
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/log) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/log) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/log) ignored
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extensions ['ros']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extension 'ros'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extensions ['cmake', 'python']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extension 'cmake'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extension 'python'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extensions ['python_setup_py']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws) by extension 'python_setup_py'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/build) by extensions ['ignore', 'ignore_ament_install']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/build) by extension 'ignore'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/build) ignored
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/install) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/install) by extension 'ignore'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/install) ignored
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/log) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/log) by extension 'ignore'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/log) ignored
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extension 'ignore'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extension 'ignore_ament_install'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extensions ['colcon_pkg']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extension 'colcon_pkg'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extensions ['colcon_meta']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extension 'colcon_meta'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extensions ['ros']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extension 'ros'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extensions ['cmake', 'python']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extension 'cmake'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extension 'python'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extensions ['python_setup_py']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src) by extension 'python_setup_py'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extension 'ignore'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extension 'ignore_ament_install'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extensions ['colcon_pkg']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extension 'colcon_pkg'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extensions ['colcon_meta']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extension 'colcon_meta'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extensions ['ros']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/src/seano_vision) by extension 'ros'
+[0.420s] DEBUG:colcon.colcon_core.package_identification:Package 'seano-collision-avoidance/seano_ca_ws/src/seano_vision' with type 'ros.ament_python' and name 'seano_vision'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extensions ['ignore', 'ignore_ament_install']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extension 'ignore'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extension 'ignore_ament_install'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extensions ['colcon_pkg']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extension 'colcon_pkg'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extensions ['colcon_meta']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extension 'colcon_meta'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extensions ['ros']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extension 'ros'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extensions ['cmake', 'python']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extension 'cmake'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extension 'python'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extensions ['python_setup_py']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/seano_ca_ws/test_media) by extension 'python_setup_py'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extensions ['ignore', 'ignore_ament_install']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extension 'ignore'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extension 'ignore_ament_install'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extensions ['colcon_pkg']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extension 'colcon_pkg'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extensions ['colcon_meta']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extension 'colcon_meta'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extension 'ros'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extensions ['cmake', 'python']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extension 'cmake'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extension 'python'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extensions ['python_setup_py']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(seano-collision-avoidance/tools) by extension 'python_setup_py'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extensions ['ignore', 'ignore_ament_install']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extension 'ignore'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extension 'ignore_ament_install'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extensions ['colcon_pkg']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extension 'colcon_pkg'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extensions ['colcon_meta']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extension 'colcon_meta'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extensions ['ros']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extension 'ros'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extensions ['cmake', 'python']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extension 'cmake'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extension 'python'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extensions ['python_setup_py']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe) by extension 'python_setup_py'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/build) by extensions ['ignore', 'ignore_ament_install']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/build) by extension 'ignore'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/build) ignored
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/install) by extensions ['ignore', 'ignore_ament_install']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/install) by extension 'ignore'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/install) ignored
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/log) by extensions ['ignore', 'ignore_ament_install']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/log) by extension 'ignore'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/log) ignored
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extensions ['ignore', 'ignore_ament_install']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extension 'ignore'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extension 'ignore_ament_install'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extensions ['colcon_pkg']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extension 'colcon_pkg'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extensions ['colcon_meta']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extension 'colcon_meta'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extensions ['ros']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extension 'ros'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extensions ['cmake', 'python']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extension 'cmake'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extension 'python'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extensions ['python_setup_py']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src) by extension 'python_setup_py'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extensions ['ignore', 'ignore_ament_install']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extension 'ignore'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extension 'ignore_ament_install'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extensions ['colcon_pkg']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extension 'colcon_pkg'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extensions ['colcon_meta']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extension 'colcon_meta'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extensions ['ros']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_dashboard) by extension 'ros'
+[0.434s] DEBUG:colcon.colcon_core.package_identification:Package 'seano-fail-safe/src/usv_dashboard' with type 'ros.ament_python' and name 'usv_dashboard'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extension 'ignore'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extension 'ignore_ament_install'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extensions ['colcon_pkg']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extension 'colcon_pkg'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extensions ['colcon_meta']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extension 'colcon_meta'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extensions ['ros']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(seano-fail-safe/src/usv_sim) by extension 'ros'
+[0.437s] DEBUG:colcon.colcon_core.package_identification:Package 'seano-fail-safe/src/usv_sim' with type 'ros.ament_python' and name 'usv_sim'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extension 'ignore_ament_install'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extensions ['colcon_pkg']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extension 'colcon_pkg'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extensions ['colcon_meta']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extension 'colcon_meta'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extensions ['ros']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extension 'ros'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extensions ['cmake', 'python']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extension 'cmake'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extension 'python'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extensions ['python_setup_py']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger) by extension 'python_setup_py'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/build) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/build) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/build) ignored
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/install) by extensions ['ignore', 'ignore_ament_install']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/install) by extension 'ignore'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/install) ignored
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/log) by extensions ['ignore', 'ignore_ament_install']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/log) by extension 'ignore'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/log) ignored
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extensions ['ignore', 'ignore_ament_install']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extension 'ignore'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extension 'ignore_ament_install'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extensions ['colcon_pkg']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extension 'colcon_pkg'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extensions ['colcon_meta']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extension 'colcon_meta'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extensions ['ros']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extension 'ros'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extensions ['cmake', 'python']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extension 'cmake'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extension 'python'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extensions ['python_setup_py']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src) by extension 'python_setup_py'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/build) by extension 'ignore'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/build) ignored
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/install) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/install) ignored
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/log) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/log) ignored
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extensions ['ignore', 'ignore_ament_install']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extension 'ignore_ament_install'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extensions ['colcon_pkg']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extension 'colcon_pkg'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extensions ['colcon_meta']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extension 'colcon_meta'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extensions ['ros']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_logger) by extension 'ros'
+[0.445s] DEBUG:colcon.colcon_core.package_identification:Package 'seano-logger/src/seano_logger' with type 'ros.ament_python' and name 'seano_logger'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extensions ['ignore', 'ignore_ament_install']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extension 'ignore'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extension 'ignore_ament_install'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extensions ['colcon_pkg']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extension 'colcon_pkg'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extensions ['colcon_meta']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extension 'colcon_meta'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extensions ['ros']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(seano-logger/src/seano_sensors) by extension 'ros'
+[0.447s] DEBUG:colcon.colcon_core.package_identification:Package 'seano-logger/src/seano_sensors' with type 'ros.ament_python' and name 'seano_sensors'
+[0.447s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.447s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.447s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.447s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.447s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.507s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/seano/resource_git/install/seano_waypoint_control' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.508s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/seano/resource_git/seano-logger/install
+[0.509s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/seano/resource_git/install
+[0.511s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 13 installed packages in /home/seano/Seano_ws/install
+[0.513s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 283 installed packages in /opt/ros/humble
+[0.516s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'cmake_args' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'cmake_target' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'cmake_clean_cache' from command line to 'False'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'cmake_clean_first' from command line to 'False'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'cmake_force_configure' from command line to 'False'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'ament_cmake_args' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'catkin_cmake_args' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'seano_anti_theft' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.598s] DEBUG:colcon.colcon_core.verb:Building package 'seano_anti_theft' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seano/resource_git/build/seano_anti_theft', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seano/resource_git/install/seano_anti_theft', 'merge_install': False, 'path': '/home/seano/resource_git/seano-anti-theft', 'symlink_install': True, 'test_result_base': None}
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'cmake_args' from command line to 'None'
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'cmake_target' from command line to 'None'
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'cmake_clean_cache' from command line to 'False'
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'cmake_clean_first' from command line to 'False'
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'cmake_force_configure' from command line to 'False'
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'ament_cmake_args' from command line to 'None'
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'catkin_cmake_args' from command line to 'None'
+[0.599s] Level 5:colcon.colcon_core.verb:set package 'seano_logger' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.599s] DEBUG:colcon.colcon_core.verb:Building package 'seano_logger' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seano/resource_git/build/seano_logger', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seano/resource_git/install/seano_logger', 'merge_install': False, 'path': '/home/seano/resource_git/seano-logger/src/seano_logger', 'symlink_install': True, 'test_result_base': None}
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'cmake_args' from command line to 'None'
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'cmake_target' from command line to 'None'
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'cmake_clean_cache' from command line to 'False'
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'cmake_clean_first' from command line to 'False'
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'cmake_force_configure' from command line to 'False'
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'ament_cmake_args' from command line to 'None'
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'catkin_cmake_args' from command line to 'None'
+[0.600s] Level 5:colcon.colcon_core.verb:set package 'seano_sensors' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.600s] DEBUG:colcon.colcon_core.verb:Building package 'seano_sensors' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seano/resource_git/build/seano_sensors', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seano/resource_git/install/seano_sensors', 'merge_install': False, 'path': '/home/seano/resource_git/seano-logger/src/seano_sensors', 'symlink_install': True, 'test_result_base': None}
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'cmake_args' from command line to 'None'
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'cmake_target' from command line to 'None'
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'cmake_clean_cache' from command line to 'False'
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'cmake_clean_first' from command line to 'False'
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'cmake_force_configure' from command line to 'False'
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'ament_cmake_args' from command line to 'None'
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'catkin_cmake_args' from command line to 'None'
+[0.601s] Level 5:colcon.colcon_core.verb:set package 'seano_vision' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.601s] DEBUG:colcon.colcon_core.verb:Building package 'seano_vision' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seano/resource_git/build/seano_vision', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seano/resource_git/install/seano_vision', 'merge_install': False, 'path': '/home/seano/resource_git/seano-collision-avoidance/seano_ca_ws/src/seano_vision', 'symlink_install': True, 'test_result_base': None}
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'cmake_args' from command line to 'None'
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'cmake_target' from command line to 'None'
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.602s] Level 5:colcon.colcon_core.verb:set package 'seano_waypoint_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.602s] DEBUG:colcon.colcon_core.verb:Building package 'seano_waypoint_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seano/resource_git/build/seano_waypoint_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seano/resource_git/install/seano_waypoint_control', 'merge_install': False, 'path': '/home/seano/resource_git/seano-autonomous-control', 'symlink_install': True, 'test_result_base': None}
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'cmake_args' from command line to 'None'
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'cmake_target' from command line to 'None'
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'cmake_clean_cache' from command line to 'False'
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'cmake_clean_first' from command line to 'False'
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'cmake_force_configure' from command line to 'False'
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'ament_cmake_args' from command line to 'None'
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'catkin_cmake_args' from command line to 'None'
+[0.603s] Level 5:colcon.colcon_core.verb:set package 'usv_dashboard' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.604s] DEBUG:colcon.colcon_core.verb:Building package 'usv_dashboard' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seano/resource_git/build/usv_dashboard', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seano/resource_git/install/usv_dashboard', 'merge_install': False, 'path': '/home/seano/resource_git/seano-fail-safe/src/usv_dashboard', 'symlink_install': True, 'test_result_base': None}
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'cmake_args' from command line to 'None'
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'cmake_target' from command line to 'None'
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'cmake_clean_first' from command line to 'False'
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'cmake_force_configure' from command line to 'False'
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'ament_cmake_args' from command line to 'None'
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'usv_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.605s] DEBUG:colcon.colcon_core.verb:Building package 'usv_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seano/resource_git/build/usv_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seano/resource_git/install/usv_sim', 'merge_install': False, 'path': '/home/seano/resource_git/seano-fail-safe/src/usv_sim', 'symlink_install': True, 'test_result_base': None}
+[0.605s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.607s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.608s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seano/resource_git/seano-anti-theft' with build type 'ament_python'
+[0.608s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_anti_theft', 'ament_prefix_path')
+[0.613s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.613s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/hook/ament_prefix_path.ps1'
+[0.615s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/hook/ament_prefix_path.dsv'
+[0.616s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/hook/ament_prefix_path.sh'
+[0.617s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.617s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.627s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seano/resource_git/seano-logger/src/seano_logger' with build type 'ament_python'
+[0.627s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_logger', 'ament_prefix_path')
+[0.627s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_logger/share/seano_logger/hook/ament_prefix_path.ps1'
+[0.629s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_logger/share/seano_logger/hook/ament_prefix_path.dsv'
+[0.629s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_logger/share/seano_logger/hook/ament_prefix_path.sh'
+[0.631s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.631s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.639s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seano/resource_git/seano-logger/src/seano_sensors' with build type 'ament_python'
+[0.640s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_sensors', 'ament_prefix_path')
+[0.640s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/hook/ament_prefix_path.ps1'
+[0.641s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/hook/ament_prefix_path.dsv'
+[0.642s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/hook/ament_prefix_path.sh'
+[0.643s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.643s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.652s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seano/resource_git/seano-collision-avoidance/seano_ca_ws/src/seano_vision' with build type 'ament_python'
+[0.652s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_vision', 'ament_prefix_path')
+[0.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_vision/share/seano_vision/hook/ament_prefix_path.ps1'
+[0.654s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_vision/share/seano_vision/hook/ament_prefix_path.dsv'
+[0.655s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_vision/share/seano_vision/hook/ament_prefix_path.sh'
+[0.656s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.656s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.664s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seano/resource_git/seano-autonomous-control' with build type 'ament_python'
+[0.665s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_waypoint_control', 'ament_prefix_path')
+[0.665s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/hook/ament_prefix_path.ps1'
+[0.666s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/hook/ament_prefix_path.dsv'
+[0.667s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/hook/ament_prefix_path.sh'
+[0.668s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.668s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.677s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seano/resource_git/seano-fail-safe/src/usv_dashboard' with build type 'ament_python'
+[0.677s] Level 1:colcon.colcon_core.shell:create_environment_hook('usv_dashboard', 'ament_prefix_path')
+[0.677s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/hook/ament_prefix_path.ps1'
+[0.679s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/hook/ament_prefix_path.dsv'
+[0.679s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/hook/ament_prefix_path.sh'
+[0.680s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.680s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.217s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seano/resource_git/seano-anti-theft'
+[1.217s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.218s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.732s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seano/resource_git/seano-logger/src/seano_logger'
+[1.733s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.733s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.259s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seano/resource_git/seano-logger/src/seano_sensors'
+[2.260s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.260s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.825s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seano/resource_git/seano-collision-avoidance/seano_ca_ws/src/seano_vision'
+[2.826s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.826s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.379s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seano/resource_git/seano-autonomous-control'
+[3.380s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.380s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.940s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seano/resource_git/seano-fail-safe/src/usv_dashboard'
+[3.941s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.941s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.362s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seano/resource_git/build/seano_sensors': PYTHONPATH=/home/seano/resource_git/build/seano_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_sensors/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_sensors/build --no-deps symlink_data
+[5.484s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seano/resource_git/build/seano_anti_theft': PYTHONPATH=/home/seano/resource_git/build/seano_anti_theft/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_anti_theft/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_anti_theft/build --no-deps symlink_data
+[5.745s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seano/resource_git/build/seano_logger': PYTHONPATH=/home/seano/resource_git/build/seano_logger/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_logger/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_logger/build --no-deps symlink_data
+[5.795s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seano/resource_git/build/usv_dashboard': PYTHONPATH=/home/seano/resource_git/build/usv_dashboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/usv_dashboard/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/usv_dashboard/build --no-deps symlink_data
+[5.855s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seano/resource_git/build/seano_waypoint_control': PYTHONPATH=/home/seano/resource_git/build/seano_waypoint_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_waypoint_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_waypoint_control/build --no-deps symlink_data
+[5.905s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seano/resource_git/build/seano_vision': PYTHONPATH=/home/seano/resource_git/build/seano_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_vision/build --no-deps symlink_data
+[7.444s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_anti_theft', 'pythonpath_develop')
+[7.445s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_anti_theft/share/seano_anti_theft/hook/pythonpath_develop.ps1'
+[7.447s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/build/seano_anti_theft/share/seano_anti_theft/hook/pythonpath_develop.dsv'
+[7.448s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_anti_theft/share/seano_anti_theft/hook/pythonpath_develop.sh'
+[7.453s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seano/resource_git/build/seano_anti_theft' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_anti_theft/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_anti_theft/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_anti_theft/build --no-deps symlink_data
+[7.457s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_anti_theft' for CMake module files
+[7.458s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_anti_theft' for CMake config files
+[7.467s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_anti_theft/lib'
+[7.467s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_anti_theft/bin'
+[7.467s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_anti_theft/lib/pkgconfig/seano_anti_theft.pc'
+[7.468s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_anti_theft/lib/python3.10/site-packages'
+[7.468s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_anti_theft', 'pythonpath')
+[7.469s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/hook/pythonpath.ps1'
+[7.485s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/hook/pythonpath.dsv'
+[7.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/hook/pythonpath.sh'
+[7.489s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_anti_theft/bin'
+[7.489s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(seano_anti_theft)
+[7.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/package.ps1'
+[7.492s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/package.dsv'
+[7.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/package.sh'
+[7.495s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/package.bash'
+[7.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/package.zsh'
+[7.503s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seano/resource_git/install/seano_anti_theft/share/colcon-core/packages/seano_anti_theft)
+[7.514s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seano/resource_git/seano-fail-safe/src/usv_sim' with build type 'ament_python'
+[7.515s] Level 1:colcon.colcon_core.shell:create_environment_hook('usv_sim', 'ament_prefix_path')
+[7.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/usv_sim/share/usv_sim/hook/ament_prefix_path.ps1'
+[7.517s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/usv_sim/share/usv_sim/hook/ament_prefix_path.dsv'
+[7.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/usv_sim/share/usv_sim/hook/ament_prefix_path.sh'
+[7.527s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.529s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.550s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_sensors', 'pythonpath_develop')
+[7.551s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seano/resource_git/build/seano_sensors' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_sensors/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_sensors/build --no-deps symlink_data
+[7.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_sensors/share/seano_sensors/hook/pythonpath_develop.ps1'
+[7.558s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/build/seano_sensors/share/seano_sensors/hook/pythonpath_develop.dsv'
+[7.559s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_sensors/share/seano_sensors/hook/pythonpath_develop.sh'
+[7.560s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_sensors' for CMake module files
+[7.561s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_sensors' for CMake config files
+[7.567s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_sensors/lib'
+[7.568s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_sensors/bin'
+[7.568s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_sensors/lib/pkgconfig/seano_sensors.pc'
+[7.569s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_sensors/lib/python3.10/site-packages'
+[7.569s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_sensors', 'pythonpath')
+[7.569s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/hook/pythonpath.ps1'
+[7.570s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/hook/pythonpath.dsv'
+[7.571s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/hook/pythonpath.sh'
+[7.578s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_sensors/bin'
+[7.578s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(seano_sensors)
+[7.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/package.ps1'
+[7.581s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/package.dsv'
+[7.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/package.sh'
+[7.583s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/package.bash'
+[7.584s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_sensors/share/seano_sensors/package.zsh'
+[7.585s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seano/resource_git/install/seano_sensors/share/colcon-core/packages/seano_sensors)
+[8.161s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seano/resource_git/seano-fail-safe/src/usv_sim'
+[8.162s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.162s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.186s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_waypoint_control', 'pythonpath_develop')
+[8.188s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_waypoint_control/share/seano_waypoint_control/hook/pythonpath_develop.ps1'
+[8.189s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seano/resource_git/build/seano_waypoint_control' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_waypoint_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_waypoint_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_waypoint_control/build --no-deps symlink_data
+[8.191s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/build/seano_waypoint_control/share/seano_waypoint_control/hook/pythonpath_develop.dsv'
+[8.192s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_waypoint_control/share/seano_waypoint_control/hook/pythonpath_develop.sh'
+[8.195s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_waypoint_control' for CMake module files
+[8.196s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_waypoint_control' for CMake config files
+[8.198s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_waypoint_control/lib'
+[8.198s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_waypoint_control/bin'
+[8.199s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_waypoint_control/lib/pkgconfig/seano_waypoint_control.pc'
+[8.199s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_waypoint_control/lib/python3.10/site-packages'
+[8.200s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_waypoint_control', 'pythonpath')
+[8.201s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/hook/pythonpath.ps1'
+[8.202s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/hook/pythonpath.dsv'
+[8.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/hook/pythonpath.sh'
+[8.206s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_waypoint_control/bin'
+[8.207s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(seano_waypoint_control)
+[8.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/package.ps1'
+[8.210s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/package.dsv'
+[8.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/package.sh'
+[8.214s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/package.bash'
+[8.215s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control/package.zsh'
+[8.216s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seano/resource_git/install/seano_waypoint_control/share/colcon-core/packages/seano_waypoint_control)
+[8.218s] Level 1:colcon.colcon_core.shell:create_environment_hook('usv_dashboard', 'pythonpath_develop')
+[8.219s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/usv_dashboard/share/usv_dashboard/hook/pythonpath_develop.ps1'
+[8.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seano/resource_git/build/usv_dashboard' returned '0': PYTHONPATH=/home/seano/resource_git/build/usv_dashboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/usv_dashboard/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/usv_dashboard/build --no-deps symlink_data
+[8.223s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/build/usv_dashboard/share/usv_dashboard/hook/pythonpath_develop.dsv'
+[8.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/usv_dashboard/share/usv_dashboard/hook/pythonpath_develop.sh'
+[8.228s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_dashboard' for CMake module files
+[8.230s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_dashboard' for CMake config files
+[8.232s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_dashboard/lib'
+[8.233s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_dashboard/bin'
+[8.233s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_dashboard/lib/pkgconfig/usv_dashboard.pc'
+[8.234s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_dashboard/lib/python3.10/site-packages'
+[8.234s] Level 1:colcon.colcon_core.shell:create_environment_hook('usv_dashboard', 'pythonpath')
+[8.235s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/hook/pythonpath.ps1'
+[8.236s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/hook/pythonpath.dsv'
+[8.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/hook/pythonpath.sh'
+[8.240s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_dashboard/bin'
+[8.240s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(usv_dashboard)
+[8.242s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/package.ps1'
+[8.244s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/package.dsv'
+[8.246s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/package.sh'
+[8.247s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/package.bash'
+[8.248s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/package.zsh'
+[8.250s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seano/resource_git/install/usv_dashboard/share/colcon-core/packages/usv_dashboard)
+[8.251s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_vision', 'pythonpath_develop')
+[8.251s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_vision/share/seano_vision/hook/pythonpath_develop.ps1'
+[8.254s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/build/seano_vision/share/seano_vision/hook/pythonpath_develop.dsv'
+[8.255s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seano/resource_git/build/seano_vision' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_vision/build --no-deps symlink_data
+[8.256s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_vision/share/seano_vision/hook/pythonpath_develop.sh'
+[8.259s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_vision' for CMake module files
+[8.261s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_vision' for CMake config files
+[8.264s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_vision/lib'
+[8.264s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_vision/bin'
+[8.264s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_vision/lib/pkgconfig/seano_vision.pc'
+[8.265s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_vision/lib/python3.10/site-packages'
+[8.265s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_vision', 'pythonpath')
+[8.266s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_vision/share/seano_vision/hook/pythonpath.ps1'
+[8.267s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_vision/share/seano_vision/hook/pythonpath.dsv'
+[8.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_vision/share/seano_vision/hook/pythonpath.sh'
+[8.270s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_vision/bin'
+[8.270s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(seano_vision)
+[8.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_vision/share/seano_vision/package.ps1'
+[8.273s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seano/resource_git/install/seano_vision/share/seano_vision/package.dsv'
+[8.275s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_vision/share/seano_vision/package.sh'
+[8.276s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_vision/share/seano_vision/package.bash'
+[8.277s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_vision/share/seano_vision/package.zsh'
+[8.278s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seano/resource_git/install/seano_vision/share/colcon-core/packages/seano_vision)
+[8.279s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_logger', 'pythonpath_develop')
+[8.280s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_logger/share/seano_logger/hook/pythonpath_develop.ps1'
+[8.283s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seano/resource_git/build/seano_logger' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_logger/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_logger/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_logger/build --no-deps symlink_data
+[8.283s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/build/seano_logger/share/seano_logger/hook/pythonpath_develop.dsv'
+[8.285s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/seano_logger/share/seano_logger/hook/pythonpath_develop.sh'
+[8.287s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_logger' for CMake module files
+[8.288s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_logger' for CMake config files
+[8.290s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_logger/lib'
+[8.290s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_logger/bin'
+[8.290s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_logger/lib/pkgconfig/seano_logger.pc'
+[8.291s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_logger/lib/python3.10/site-packages'
+[8.291s] Level 1:colcon.colcon_core.shell:create_environment_hook('seano_logger', 'pythonpath')
+[8.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_logger/share/seano_logger/hook/pythonpath.ps1'
+[8.293s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/seano_logger/share/seano_logger/hook/pythonpath.dsv'
+[8.294s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/seano_logger/share/seano_logger/hook/pythonpath.sh'
+[8.297s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/seano_logger/bin'
+[8.297s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(seano_logger)
+[8.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_logger/share/seano_logger/package.ps1'
+[8.300s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seano/resource_git/install/seano_logger/share/seano_logger/package.dsv'
+[8.301s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_logger/share/seano_logger/package.sh'
+[8.303s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_logger/share/seano_logger/package.bash'
+[8.304s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/seano_logger/share/seano_logger/package.zsh'
+[8.305s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seano/resource_git/install/seano_logger/share/colcon-core/packages/seano_logger)
+[9.430s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seano/resource_git/build/usv_sim': PYTHONPATH=/home/seano/resource_git/build/usv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/usv_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/usv_sim/build --no-deps symlink_data
+[10.925s] Level 1:colcon.colcon_core.shell:create_environment_hook('usv_sim', 'pythonpath_develop')
+[10.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/usv_sim/share/usv_sim/hook/pythonpath_develop.ps1'
+[10.926s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seano/resource_git/build/usv_sim' returned '0': PYTHONPATH=/home/seano/resource_git/build/usv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/usv_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/usv_sim/build --no-deps symlink_data
+[10.928s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/build/usv_sim/share/usv_sim/hook/pythonpath_develop.dsv'
+[10.929s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/build/usv_sim/share/usv_sim/hook/pythonpath_develop.sh'
+[10.930s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_sim' for CMake module files
+[10.931s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_sim' for CMake config files
+[10.932s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_sim/lib'
+[10.932s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_sim/bin'
+[10.933s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_sim/lib/pkgconfig/usv_sim.pc'
+[10.933s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_sim/lib/python3.10/site-packages'
+[10.933s] Level 1:colcon.colcon_core.shell:create_environment_hook('usv_sim', 'pythonpath')
+[10.934s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/usv_sim/share/usv_sim/hook/pythonpath.ps1'
+[10.935s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seano/resource_git/install/usv_sim/share/usv_sim/hook/pythonpath.dsv'
+[10.936s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seano/resource_git/install/usv_sim/share/usv_sim/hook/pythonpath.sh'
+[10.937s] Level 1:colcon.colcon_core.environment:checking '/home/seano/resource_git/install/usv_sim/bin'
+[10.937s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(usv_sim)
+[10.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/usv_sim/share/usv_sim/package.ps1'
+[10.939s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seano/resource_git/install/usv_sim/share/usv_sim/package.dsv'
+[10.940s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/usv_sim/share/usv_sim/package.sh'
+[10.941s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/usv_sim/share/usv_sim/package.bash'
+[10.942s] INFO:colcon.colcon_core.shell:Creating package script '/home/seano/resource_git/install/usv_sim/share/usv_sim/package.zsh'
+[10.943s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seano/resource_git/install/usv_sim/share/colcon-core/packages/usv_sim)
+[10.943s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[10.944s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[10.944s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[10.945s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[10.959s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[10.960s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[10.960s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[10.990s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[10.991s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/seano/resource_git/install/local_setup.ps1'
+[10.996s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/seano/resource_git/install/_local_setup_util_ps1.py'
+[11.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/seano/resource_git/install/setup.ps1'
+[11.005s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/seano/resource_git/install/local_setup.sh'
+[11.007s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/seano/resource_git/install/_local_setup_util_sh.py'
+[11.009s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/seano/resource_git/install/setup.sh'
+[11.046s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/seano/resource_git/install/local_setup.bash'
+[11.047s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/seano/resource_git/install/setup.bash'
+[11.050s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/seano/resource_git/install/local_setup.zsh'
+[11.051s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/seano/resource_git/install/setup.zsh'

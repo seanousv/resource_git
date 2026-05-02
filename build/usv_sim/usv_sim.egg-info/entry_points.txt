@@ -1,0 +1,4 @@
+[console_scripts]
+battery_dummy = usv_sim.scripts.battery_dummy:main
+waypoint_mission = usv_sim.waypoint_mission:main
+waypoint_mission2 = usv_sim.waypoint_mission2:main

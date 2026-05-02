@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating seano_anti_theft.egg-info
+writing seano_anti_theft.egg-info/PKG-INFO
+writing dependency_links to seano_anti_theft.egg-info/dependency_links.txt
+writing entry points to seano_anti_theft.egg-info/entry_points.txt
+writing requirements to seano_anti_theft.egg-info/requires.txt
+writing top-level names to seano_anti_theft.egg-info/top_level.txt
+writing manifest file 'seano_anti_theft.egg-info/SOURCES.txt'
+reading manifest file 'seano_anti_theft.egg-info/SOURCES.txt'
+writing manifest file 'seano_anti_theft.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/seano/resource_git/install/seano_anti_theft/lib/python3.10/site-packages/seano-anti-theft.egg-link (link to .)
+Installing theft_node script to /home/seano/resource_git/install/seano_anti_theft/lib/seano_anti_theft
+
+Installed /home/seano/resource_git/build/seano_anti_theft
+running symlink_data
+creating /home/seano/resource_git/install/seano_anti_theft/share/ament_index/resource_index/packages
+symbolically linking /home/seano/resource_git/build/seano_anti_theft/resource/seano_anti_theft -> /home/seano/resource_git/install/seano_anti_theft/share/ament_index/resource_index/packages
+symbolically linking /home/seano/resource_git/build/seano_anti_theft/package.xml -> /home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft
+creating /home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/launch
+symbolically linking /home/seano/resource_git/build/seano_anti_theft/launch/anti_theft.launch.py -> /home/seano/resource_git/install/seano_anti_theft/share/seano_anti_theft/launch

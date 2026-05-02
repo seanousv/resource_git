@@ -1,0 +1,9 @@
+source;share/seano_anti_theft/hook/pythonpath.ps1
+source;share/seano_anti_theft/hook/pythonpath.dsv
+source;share/seano_anti_theft/hook/pythonpath.sh
+source;share/seano_anti_theft/hook/ament_prefix_path.ps1
+source;share/seano_anti_theft/hook/ament_prefix_path.dsv
+source;share/seano_anti_theft/hook/ament_prefix_path.sh
+source;../../build/seano_anti_theft/share/seano_anti_theft/hook/pythonpath_develop.ps1
+source;../../build/seano_anti_theft/share/seano_anti_theft/hook/pythonpath_develop.dsv
+source;../../build/seano_anti_theft/share/seano_anti_theft/hook/pythonpath_develop.sh

@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating usv_sim.egg-info
+writing usv_sim.egg-info/PKG-INFO
+writing dependency_links to usv_sim.egg-info/dependency_links.txt
+writing entry points to usv_sim.egg-info/entry_points.txt
+writing requirements to usv_sim.egg-info/requires.txt
+writing top-level names to usv_sim.egg-info/top_level.txt
+writing manifest file 'usv_sim.egg-info/SOURCES.txt'
+reading manifest file 'usv_sim.egg-info/SOURCES.txt'
+writing manifest file 'usv_sim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/seano/resource_git/install/usv_sim/lib/python3.10/site-packages/usv-sim.egg-link (link to .)
+Installing battery_dummy script to /home/seano/resource_git/install/usv_sim/lib/usv_sim
+Installing waypoint_mission script to /home/seano/resource_git/install/usv_sim/lib/usv_sim
+Installing waypoint_mission2 script to /home/seano/resource_git/install/usv_sim/lib/usv_sim
+
+Installed /home/seano/resource_git/build/usv_sim
+running symlink_data
+creating /home/seano/resource_git/install/usv_sim/share/ament_index/resource_index/packages
+symbolically linking /home/seano/resource_git/build/usv_sim/resource/usv_sim -> /home/seano/resource_git/install/usv_sim/share/ament_index/resource_index/packages
+symbolically linking /home/seano/resource_git/build/usv_sim/package.xml -> /home/seano/resource_git/install/usv_sim/share/usv_sim

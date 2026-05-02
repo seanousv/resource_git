@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+resource/usv_dashboard
+usv_dashboard/__init__.py
+usv_dashboard/dashboard_node.py
+usv_dashboard.egg-info/PKG-INFO
+usv_dashboard.egg-info/SOURCES.txt
+usv_dashboard.egg-info/dependency_links.txt
+usv_dashboard.egg-info/entry_points.txt
+usv_dashboard.egg-info/requires.txt
+usv_dashboard.egg-info/top_level.txt
+usv_dashboard.egg-info/zip-safe
+usv_dashboard/templates/index.html

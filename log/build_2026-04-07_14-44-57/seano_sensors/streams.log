@@ -1,0 +1,27 @@
+[4.722s] Invoking command in '/home/seano/resource_git/build/seano_sensors': PYTHONPATH=/home/seano/resource_git/build/seano_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_sensors/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_sensors/build --no-deps symlink_data
+[5.892s] running develop
+[6.486s] running egg_info
+[6.526s] creating seano_sensors.egg-info
+[6.527s] writing seano_sensors.egg-info/PKG-INFO
+[6.528s] writing dependency_links to seano_sensors.egg-info/dependency_links.txt
+[6.529s] writing entry points to seano_sensors.egg-info/entry_points.txt
+[6.529s] writing requirements to seano_sensors.egg-info/requires.txt
+[6.530s] writing top-level names to seano_sensors.egg-info/top_level.txt
+[6.530s] writing manifest file 'seano_sensors.egg-info/SOURCES.txt'
+[6.637s] reading manifest file 'seano_sensors.egg-info/SOURCES.txt'
+[6.639s] writing manifest file 'seano_sensors.egg-info/SOURCES.txt'
+[6.710s] running build_ext
+[6.711s] Creating /home/seano/resource_git/install/seano_sensors/lib/python3.10/site-packages/seano-sensors.egg-link (link to .)
+[6.713s] Installing adcp_reader script to /home/seano/resource_git/install/seano_sensors/lib/seano_sensors
+[6.715s] Installing battery_reader script to /home/seano/resource_git/install/seano_sensors/lib/seano_sensors
+[6.715s] Installing ctd_reader script to /home/seano/resource_git/install/seano_sensors/lib/seano_sensors
+[6.716s] Installing gps_reader script to /home/seano/resource_git/install/seano_sensors/lib/seano_sensors
+[6.716s] Installing imu_reader script to /home/seano/resource_git/install/seano_sensors/lib/seano_sensors
+[6.716s] Installing sbes_reader script to /home/seano/resource_git/install/seano_sensors/lib/seano_sensors
+[6.717s] 
+[6.717s] Installed /home/seano/resource_git/build/seano_sensors
+[6.717s] running symlink_data
+[6.718s] creating /home/seano/resource_git/install/seano_sensors/share/ament_index/resource_index/packages
+[6.718s] symbolically linking /home/seano/resource_git/build/seano_sensors/resource/seano_sensors -> /home/seano/resource_git/install/seano_sensors/share/ament_index/resource_index/packages
+[6.719s] symbolically linking /home/seano/resource_git/build/seano_sensors/package.xml -> /home/seano/resource_git/install/seano_sensors/share/seano_sensors
+[6.911s] Invoked command in '/home/seano/resource_git/build/seano_sensors' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_sensors/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_sensors/build --no-deps symlink_data

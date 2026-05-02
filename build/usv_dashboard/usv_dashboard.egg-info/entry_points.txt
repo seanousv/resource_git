@@ -1,0 +1,2 @@
+[console_scripts]
+dashboard_node = usv_dashboard.dashboard_node:main

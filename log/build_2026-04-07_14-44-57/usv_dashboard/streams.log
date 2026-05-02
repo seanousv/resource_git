@@ -1,0 +1,24 @@
+[5.118s] Invoking command in '/home/seano/resource_git/build/usv_dashboard': PYTHONPATH=/home/seano/resource_git/build/usv_dashboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/usv_dashboard/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/usv_dashboard/build --no-deps symlink_data
+[6.171s] running develop
+[6.786s] running egg_info
+[6.821s] creating usv_dashboard.egg-info
+[6.822s] writing usv_dashboard.egg-info/PKG-INFO
+[6.823s] writing dependency_links to usv_dashboard.egg-info/dependency_links.txt
+[6.823s] writing entry points to usv_dashboard.egg-info/entry_points.txt
+[6.823s] writing requirements to usv_dashboard.egg-info/requires.txt
+[6.823s] writing top-level names to usv_dashboard.egg-info/top_level.txt
+[6.824s] writing manifest file 'usv_dashboard.egg-info/SOURCES.txt'
+[6.913s] reading manifest file 'usv_dashboard.egg-info/SOURCES.txt'
+[6.915s] writing manifest file 'usv_dashboard.egg-info/SOURCES.txt'
+[6.959s] running build_ext
+[6.960s] Creating /home/seano/resource_git/install/usv_dashboard/lib/python3.10/site-packages/usv-dashboard.egg-link (link to .)
+[6.963s] Installing dashboard_node script to /home/seano/resource_git/install/usv_dashboard/lib/usv_dashboard
+[6.964s] 
+[6.965s] Installed /home/seano/resource_git/build/usv_dashboard
+[6.965s] running symlink_data
+[6.966s] creating /home/seano/resource_git/install/usv_dashboard/share/ament_index/resource_index/packages
+[6.967s] symbolically linking /home/seano/resource_git/build/usv_dashboard/resource/usv_dashboard -> /home/seano/resource_git/install/usv_dashboard/share/ament_index/resource_index/packages
+[6.968s] symbolically linking /home/seano/resource_git/build/usv_dashboard/package.xml -> /home/seano/resource_git/install/usv_dashboard/share/usv_dashboard
+[6.969s] creating /home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/templates
+[6.970s] symbolically linking /home/seano/resource_git/build/usv_dashboard/usv_dashboard/templates/index.html -> /home/seano/resource_git/install/usv_dashboard/share/usv_dashboard/templates
+[7.545s] Invoked command in '/home/seano/resource_git/build/usv_dashboard' returned '0': PYTHONPATH=/home/seano/resource_git/build/usv_dashboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/usv_dashboard/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/usv_dashboard/build --no-deps symlink_data

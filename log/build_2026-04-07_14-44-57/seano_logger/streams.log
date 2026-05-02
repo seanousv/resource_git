@@ -1,0 +1,24 @@
+[5.118s] Invoking command in '/home/seano/resource_git/build/seano_logger': PYTHONPATH=/home/seano/resource_git/build/seano_logger/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_logger/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_logger/build --no-deps symlink_data
+[6.281s] running develop
+[7.020s] running egg_info
+[7.068s] creating seano_logger.egg-info
+[7.068s] writing seano_logger.egg-info/PKG-INFO
+[7.071s] writing dependency_links to seano_logger.egg-info/dependency_links.txt
+[7.071s] writing entry points to seano_logger.egg-info/entry_points.txt
+[7.072s] writing requirements to seano_logger.egg-info/requires.txt
+[7.072s] writing top-level names to seano_logger.egg-info/top_level.txt
+[7.072s] writing manifest file 'seano_logger.egg-info/SOURCES.txt'
+[7.165s] reading manifest file 'seano_logger.egg-info/SOURCES.txt'
+[7.171s] writing manifest file 'seano_logger.egg-info/SOURCES.txt'
+[7.209s] running build_ext
+[7.210s] Creating /home/seano/resource_git/install/seano_logger/lib/python3.10/site-packages/seano-logger.egg-link (link to .)
+[7.212s] Installing logger_node script to /home/seano/resource_git/install/seano_logger/lib/seano_logger
+[7.212s] 
+[7.213s] Installed /home/seano/resource_git/build/seano_logger
+[7.213s] running symlink_data
+[7.213s] creating /home/seano/resource_git/install/seano_logger/share/ament_index/resource_index/packages
+[7.214s] symbolically linking /home/seano/resource_git/build/seano_logger/resource/seano_logger -> /home/seano/resource_git/install/seano_logger/share/ament_index/resource_index/packages
+[7.214s] symbolically linking /home/seano/resource_git/build/seano_logger/package.xml -> /home/seano/resource_git/install/seano_logger/share/seano_logger
+[7.214s] creating /home/seano/resource_git/install/seano_logger/share/seano_logger/launch
+[7.215s] symbolically linking /home/seano/resource_git/build/seano_logger/launch/seano_all.launch.py -> /home/seano/resource_git/install/seano_logger/share/seano_logger/launch
+[7.656s] Invoked command in '/home/seano/resource_git/build/seano_logger' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_logger/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_logger/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_logger/build --no-deps symlink_data

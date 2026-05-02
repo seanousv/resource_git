@@ -1,0 +1,22 @@
+[5.190s] Invoking command in '/home/seano/resource_git/build/seano_waypoint_control': PYTHONPATH=/home/seano/resource_git/build/seano_waypoint_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_waypoint_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_waypoint_control/build --no-deps symlink_data
+[6.247s] running develop
+[6.822s] running egg_info
+[6.864s] creating seano_waypoint_control.egg-info
+[6.864s] writing seano_waypoint_control.egg-info/PKG-INFO
+[6.864s] writing dependency_links to seano_waypoint_control.egg-info/dependency_links.txt
+[6.865s] writing entry points to seano_waypoint_control.egg-info/entry_points.txt
+[6.865s] writing requirements to seano_waypoint_control.egg-info/requires.txt
+[6.866s] writing top-level names to seano_waypoint_control.egg-info/top_level.txt
+[6.866s] writing manifest file 'seano_waypoint_control.egg-info/SOURCES.txt'
+[6.955s] reading manifest file 'seano_waypoint_control.egg-info/SOURCES.txt'
+[6.957s] writing manifest file 'seano_waypoint_control.egg-info/SOURCES.txt'
+[7.000s] running build_ext
+[7.001s] Creating /home/seano/resource_git/install/seano_waypoint_control/lib/python3.10/site-packages/seano-waypoint-control.egg-link (link to .)
+[7.003s] Installing seano_waypoint_control script to /home/seano/resource_git/install/seano_waypoint_control/lib/seano_waypoint_control
+[7.004s] 
+[7.004s] Installed /home/seano/resource_git/build/seano_waypoint_control
+[7.004s] running symlink_data
+[7.004s] creating /home/seano/resource_git/install/seano_waypoint_control/share/ament_index/resource_index/packages
+[7.005s] symbolically linking /home/seano/resource_git/build/seano_waypoint_control/resource/seano_waypoint_control -> /home/seano/resource_git/install/seano_waypoint_control/share/ament_index/resource_index/packages
+[7.005s] symbolically linking /home/seano/resource_git/build/seano_waypoint_control/package.xml -> /home/seano/resource_git/install/seano_waypoint_control/share/seano_waypoint_control
+[7.524s] Invoked command in '/home/seano/resource_git/build/seano_waypoint_control' returned '0': PYTHONPATH=/home/seano/resource_git/build/seano_waypoint_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/seano_waypoint_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/seano_waypoint_control/build --no-deps symlink_data

@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: seano_anti_theft
+Version: 0.0.1
+Summary: ROS2 anti-theft node for CUAV / ArduPilot telemetry monitoring
+Maintainer: seano
+Maintainer-email: seano@example.com
+License: MIT
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

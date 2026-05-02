@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+resource/usv_sim
+usv_sim/__init__.py
+usv_sim/waypoint_mission.py
+usv_sim/waypoint_mission2.py
+usv_sim.egg-info/PKG-INFO
+usv_sim.egg-info/SOURCES.txt
+usv_sim.egg-info/dependency_links.txt
+usv_sim.egg-info/entry_points.txt
+usv_sim.egg-info/requires.txt
+usv_sim.egg-info/top_level.txt
+usv_sim.egg-info/zip-safe
+usv_sim/scripts/__init__.py
+usv_sim/scripts/battery_dummy.py

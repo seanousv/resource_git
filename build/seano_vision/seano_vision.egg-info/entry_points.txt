@@ -1,0 +1,19 @@
+[console_scripts]
+actuator_safety_limiter_node = seano_vision.actuator_safety_limiter_node:main
+auto_controller_stub_node = seano_vision.auto_controller_stub_node:main
+camera_node = seano_vision.camera_node:main
+command_mux_node = seano_vision.command_mux_node:main
+detector_node = seano_vision.detector_node:main
+false_positive_guard_node = seano_vision.false_positive_guard_node:main
+frame_freeze_detector_node = seano_vision.frame_freeze_detector_node:main
+mavros_rc_override_bridge_node = seano_vision.mavros_rc_override_bridge_node:main
+mission_mode_manager_node = seano_vision.mission_mode_manager_node:main
+multi_target_fusion_node = seano_vision.multi_target_fusion_node:main
+risk_evaluator_node = seano_vision.risk_evaluator_node:main
+teleop_diff_thruster_node = seano_vision.teleop_diff_thruster_node:main
+test_maneuver_node = seano_vision.test_maneuver_node:main
+thrsteer_to_auto_left_right_node = seano_vision.thrsteer_to_auto_left_right_node:main
+time_sync_node = seano_vision.time_sync_node:main
+vision_quality_node = seano_vision.vision_quality_node:main
+watchdog_failsafe_node = seano_vision.watchdog_failsafe_node:main
+waterline_horizon_node = seano_vision.waterline_horizon_node:main

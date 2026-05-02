@@ -1,0 +1,24 @@
+[1.916s] Invoking command in '/home/seano/resource_git/build/usv_sim': PYTHONPATH=/home/seano/resource_git/build/usv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/usv_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/usv_sim/build --no-deps symlink_data
+[2.688s] running develop
+[3.154s] running egg_info
+[3.190s] creating usv_sim.egg-info
+[3.191s] writing usv_sim.egg-info/PKG-INFO
+[3.192s] writing dependency_links to usv_sim.egg-info/dependency_links.txt
+[3.192s] writing entry points to usv_sim.egg-info/entry_points.txt
+[3.193s] writing requirements to usv_sim.egg-info/requires.txt
+[3.193s] writing top-level names to usv_sim.egg-info/top_level.txt
+[3.194s] writing manifest file 'usv_sim.egg-info/SOURCES.txt'
+[3.272s] reading manifest file 'usv_sim.egg-info/SOURCES.txt'
+[3.274s] writing manifest file 'usv_sim.egg-info/SOURCES.txt'
+[3.315s] running build_ext
+[3.315s] Creating /home/seano/resource_git/install/usv_sim/lib/python3.10/site-packages/usv-sim.egg-link (link to .)
+[3.317s] Installing battery_dummy script to /home/seano/resource_git/install/usv_sim/lib/usv_sim
+[3.317s] Installing waypoint_mission script to /home/seano/resource_git/install/usv_sim/lib/usv_sim
+[3.317s] Installing waypoint_mission2 script to /home/seano/resource_git/install/usv_sim/lib/usv_sim
+[3.318s] 
+[3.318s] Installed /home/seano/resource_git/build/usv_sim
+[3.318s] running symlink_data
+[3.318s] creating /home/seano/resource_git/install/usv_sim/share/ament_index/resource_index/packages
+[3.319s] symbolically linking /home/seano/resource_git/build/usv_sim/resource/usv_sim -> /home/seano/resource_git/install/usv_sim/share/ament_index/resource_index/packages
+[3.319s] symbolically linking /home/seano/resource_git/build/usv_sim/package.xml -> /home/seano/resource_git/install/usv_sim/share/usv_sim
+[3.412s] Invoked command in '/home/seano/resource_git/build/usv_sim' returned '0': PYTHONPATH=/home/seano/resource_git/build/usv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seano/resource_git/install/usv_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seano/resource_git/build/usv_sim/build --no-deps symlink_data

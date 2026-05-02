@@ -1,0 +1,2 @@
+[console_scripts]
+seano_waypoint_control = seano_waypoint_control.seano_waypoint_control:main
